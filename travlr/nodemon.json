@@ -1,4 +1,4 @@
 {
-  "watch": ["app.js", "app_server", "data"],
+  "watch": ["app.js", "app_server", "app_api", "data"],
   "ext": "js,json,hbs"
 }
